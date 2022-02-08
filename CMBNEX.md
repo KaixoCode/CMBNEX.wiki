@@ -1,4 +1,4 @@
-![image](https://kaixo.me/assets/CMBNEX.png)
+![image](https://kaixo.me/assets/CMBNEX/CMBNEX.png)
 
 ## Download
 [**Download**](https://github.com/KaixoCode/CMBNEX/releases) the VST3 file.
