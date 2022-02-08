@@ -14,8 +14,8 @@ CMBNEX is equipped with 4 oscillators, each with their own waveshaper, wavefolde
 </table>
 <table>
   <tr>
-    <th>Wavetable</th>
-    <th>Waveshaper</th>
+    <th><h3>Wavetable</h3></th>
+    <th><h3>Waveshaper</h3></th>
   </tr>
   <tr>
     <td>
@@ -30,8 +30,8 @@ The 2-dimensional waveshaper applies a certain shaper to the phase (x-axis) and 
 </table>
 <table>
   <tr>
-    <th>Wavefolder</th>
-    <th>Noise</th>
+    <th><h3>Wavefolder</h3></th>
+    <th><h3>Noise</h3></th>
   </tr>
   <tr>
     <td>
@@ -46,9 +46,9 @@ A simple noise generator. Generates white noise that can be shaped with the 'col
 </table>
 <table>
   <tr>
-    <th>Drive</th>
-    <th>Filter</th>
-    <th>Routing</th>
+    <th><h3>Drive</h3></th>
+    <th><h3>Filter</h3></th>
+    <th><h3>Routing</h3></th>
   </tr>
   <tr>
     <td>
@@ -65,25 +65,6 @@ The output of an oscillator can be sent to a Combiner input ('I', 'II', 'III', '
     </td>
   </tr>
 </table>
-
-
-### Waveshaper
-
-
-### Fold
-TODO
-
-### Noise
-TODO
-
-### Drive
-TODO
-
-### Filter
-TODO
-
-### Routing
-TODO
 
 ## Combiners
 A Combiner has 2 inputs, marked with roman numerals. Those inputs will be combined using several algorithms. Each algorithm has a separate mix slider, so you have fine control over the mix of each of them. The results of each algorithm is then summed up and normalized before it will be fed into the wavefolder, drive, and filter. Since some of the combiner algorithms can create incredibly strange waveforms, the result is always clipped, and there is an option to remove any DC offset.
