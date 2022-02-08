@@ -67,10 +67,56 @@ The output of an oscillator can be sent to a Combiner input ('I', 'II', 'III', '
 </table>
 
 ## Combiners
+<table>
+  <tr>
+    <th>Combiners</th>
+  </tr>
+  <tr>
+    <td>
+<img align="left" src="https://kaixo.me/assets/CMBNEX/CMBNEX%20Combiners.png">
 A Combiner has 2 inputs, marked with roman numerals. Those inputs will be combined using several algorithms. Each algorithm has a separate mix slider, so you have fine control over the mix of each of them. The results of each algorithm is then summed up and normalized before it will be fed into the wavefolder, drive, and filter. Since some of the combiner algorithms can create incredibly strange waveforms, the result is always clipped, and there is an option to remove any DC offset.
+    </td>
+  </tr>
+</table>
 
-### Algorithms
-TODO
+<table>
+  <tr>
+    <th colspan=5>Algorithms</th>
+  </tr>
+  <tr>
+    <td width="170" rowspan=5>
+<img align="left" width="140" height="201" src="https://kaixo.me/assets/CMBNEX/CMBNEX%20Algorithms.png">
+    </td>
+    <th>Min</th>
+    <td>Minimum of both inputs <code>min(a, b)</code></td>
+    <th>And</th>
+    <td>Bitwise and is applied to both inputs <code>a & b</code></td>
+  </tr>
+  <tr>
+    <th>Mult</th>
+    <td>The inputs are multiplied <code>a * b</code></td>
+    <th>Inlv</th>
+    <td>The bits of both inputs are interleaved.</td>
+  </tr>
+  <tr>
+    <th>Pong</th>
+    <td>The top half of the first input remains, and the bottom half of the second input <code>(a > 0 ? a : b < 0 ? b : 0)</code></td>
+    <th>Or</th>
+    <td>Bitwise or is applied to both inputs <code>a | b</code></td>
+  </tr>
+  <tr>
+    <th>XOr</th>
+    <td>Bitwise xor is applied to both inputs, after the inputs are casted to an unsigned integral.</td>
+    <th>Max</th>
+    <td>Maximum of both inputs <code>max(a, b)</code></td>
+  </tr>
+  <tr>
+    <th>Mod</th>
+    <td>Modulo operation between input, if b == 0 it's set to 1 to prevent division by 0 <code>(a % (b == 0 ? 1 : b))</code></td>
+    <th>Add</th>
+    <td>Normal addition of inputs <code>a + b</code></td>
+  </tr>
+</table>
 
 ## Modulation
 On top of all this there are 5 envelopes, 5 LFOs, and 5 macros. Each parameter has 4 slots to be modulated by any of those. Besides those modulation sources, there's also Key, Velocity, Random, and Mod (mod wheel) sources. The random source will generate a random value every time a note is pressed.
