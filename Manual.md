@@ -1,21 +1,4 @@
-# CMBNEX
 CMBNEX Is a 4 [oscillator](#Oscillators) VST3 synth with a unique tuneable 2 dimensional [waveshaper](#Waveshaper) and 3 [combiners](#Combiners) that use several algorithms to combine incoming signals. All parameters have 4 slots for internal modulation from several modulation sources like [envelopes](#Envelopes), [LFOs](#LFOs), and [macros](#Macros).
-
-Contents:
-- [Oscillator](#Oscillator)
-    - [Waveshaper](#Waveshaper)
-    - [Fold](#Fold)
-    - [Noise](#Noise)
-    - [Drive](#Drive)
-    - [Filter](#Filter)
-- [Combiner](#Combiner)
-    - [Algorithms](#Algorithms)
-- [Modulation](#Modulation)
-    - [Envelopes](#Envelopes)
-    - [LFOs](#LFOs)
-    - [Macros](#Macros)
-- [Polyphony](#Polyphony)
-- [Presets](#Presets)
 
 ## Oscillators
 The main oscillators all contain a variety of parameters to make complex and unique wave shapes. The Waveshaper section contains 9 unique waveshaping algorithms. SHP-X will transform the phase, and SHP-Y will transform the level. With Morph at 0% the SHP-X and SHP-Y both morph between 4 softer waveshapers, but by turning up the Morph it will interpolate with 5 sharper waveshapers. At 100% Morph only the sharp waveshapers are present. The output of the oscillator can be sent to Combiners and the main output ('o').
