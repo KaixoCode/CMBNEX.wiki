@@ -74,14 +74,14 @@ The output of an oscillator can be sent to a Combiner input ('I', 'II', 'III', '
   <tr>
     <td>
 <img align="left" src="https://kaixo.me/assets/CMBNEX/CMBNEX%20Combiners.png">
-A Combiner has 2 inputs, marked with roman numerals. Those inputs will be combined using several algorithms. Each algorithm has a separate mix slider, so you have fine control over the mix of each of them. The results of each algorithm is then summed up and normalized before it will be fed into the wavefolder, drive, and filter. Since some of the combiner algorithms can create incredibly strange waveforms, the result is always clipped, and there is an option to remove any DC offset.
+A Combiner has 2 inputs, marked with roman numerals. Those inputs will be combined using several algorithms. Each algorithm has a separate mix slider, so you have fine control over the mix of each of them. The results of each algorithm is then summed up and fed into the wavefolder, drive, and filter. Since some of the combiner algorithms can create incredibly strange waveforms, the result is always clipped. There is an additional option to remove DC offset.
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <th colspan=5>Algorithms</th>
+    <th colspan=5><h3>Algorithms</h3></th>
   </tr>
   <tr>
     <td width="170" rowspan=5>
