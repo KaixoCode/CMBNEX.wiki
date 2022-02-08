@@ -1,16 +1,24 @@
 CMBNEX Is a 4 [oscillator](#Oscillators) VST3 synth with a unique tuneable 2 dimensional [waveshaper](#Waveshaper) and 3 [combiners](#Combiners) that use several algorithms to combine incoming signals. All parameters have 4 slots for internal modulation from several modulation sources like [envelopes](#Envelopes), [LFOs](#LFOs), and [macros](#Macros).
 
 ## Oscillators
-The main oscillators all contain a variety of parameters to make complex and unique wave shapes. The Waveshaper section contains 9 unique waveshaping algorithms. SHP-X will transform the phase, and SHP-Y will transform the level. With Morph at 0% the SHP-X and SHP-Y both morph between 4 softer waveshapers, but by turning up the Morph it will interpolate with 5 sharper waveshapers. At 100% Morph only the sharp waveshapers are present. The output of the oscillator can be sent to Combiners and the main output ('o').
+<img align="right" src="https://kaixo.me/assets/CMBNEX/CMBNEX%20Oscillators.png">
+There are 4 oscillators, each with their own waveshaper, wavefolder, noise generator, drive, and filter. Each of these little modules can be toggled on and off, and they will be applied on the signal from left to right.
 
 ### Wavetable
-TODO
+<img align="left" src="https://kaixo.me/assets/CMBNEX/CMBNEX%20Wavetable.png">
+The oscillator is equipped with a basic anti-aliased sine-triangle-saw-square wavetable. There are several direct parameters that can change the output of the wavetable directly. The 'Phase' offsets the phase of the wavetable, however, it is applied after the 'PW' (Pulse Width) parameter. The 'PW' parameter squeezes the waveform either left (-100%) or right (100%). The 'Bend' parameter bends the waveform left (-100%) or right (100%). The 'WTP' (WaveTable Position) changes the position in the sine-triangle-saw-square wavetable. 'Sync' is the classic hard sync effect up to 800%. 'Offset' adds a vertical offset to the wave, which can be used to manually remove DC offset.
 
-### Waveshaper
+<div>
+<span>
+<h3> Waveshaper </h3>
+<img align="left" src="https://kaixo.me/assets/CMBNEX/CMBNEX%20Waveshaper.png">
+The 2-dimensional waveshaper applies a certain shaper to the phase (x-axis) and the waveform itself (y-axis). Both axes have the same 8 shapers, the 'SHP-X' and 'SHP-Y' parameters interpolate between these different shapers. Every shaper contains a mix of 3 sine-like shapers with a unique frequency parameter, the 'morph' parameter increases this frequency so the shaper will generate higher frequency harmonics. This parameter basically lets you *tune* the waveshaper. The 'freeze' button enables the frequency freeze function, which adjusts the value of the 'morph' internally so the produced harmonic content stays at the same frequency no matter what note is pressed. Practically *freezing* the harmonic content.
+</span>
+<span>
+<h3>Fold</h3>
 TODO
-
-### Fold
-TODO
+</span>
+</div>
 
 ### Noise
 TODO
