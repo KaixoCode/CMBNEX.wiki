@@ -53,7 +53,7 @@ A simple noise generator. Generates white noise that can be shaped with the 'col
   <tr>
     <td>
 <img align="left" src="https://kaixo.me/assets/CMBNEX/CMBNEX%20Drive.png">
-Simple drive algorithm, uses a tanh curve to saturate the waveform. The 'amount' parameter interpolates the signal between simply clipping the wave (0%) and using the tanh curve (100%).
+Simple drive algorithm, uses a tanh curve to saturate the waveform. The 'Shape' parameter interpolates the signal between simply clipping the wave (0%) and using the tanh curve (100%).
     </td>
     <td>
 <img align="left" src="https://kaixo.me/assets/CMBNEX/CMBNEX%20Filter.png">
