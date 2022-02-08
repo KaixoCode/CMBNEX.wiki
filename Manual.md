@@ -119,16 +119,38 @@ A Combiner has 2 inputs, marked with roman numerals. Those inputs will be combin
 </table>
 
 ## Modulation
+<table>
+  <tr>
+    <th>Modulation</th>
+  </tr>
+  <tr>
+    <td>
 On top of all this there are 5 envelopes, 5 LFOs, and 5 macros. Each parameter has 4 slots to be modulated by any of those. Besides those modulation sources, there's also Key, Velocity, Random, and Mod (mod wheel) sources. The random source will generate a random value every time a note is pressed.
+    </td>
+  </tr>
+</table>
 
-### Envelopes
-TODO
-
-### LFOs
-TODO
-
-### Macros
-TODO
+<table>
+  <tr>
+    <th>Envelopes</th>
+    <th>LFOs</th>
+    <th>Macros</th>
+  </tr>
+  <tr>
+    <td>
+<img src="https://kaixo.me/assets/CMBNEX/CMBNEX%20Envelope.png">
+CMBNEX has 5 normal ADSR envelopes. The first envelope is always mapped to the gain.
+    </td>
+    <td>
+<img src="https://kaixo.me/assets/CMBNEX/CMBNEX%20LFOs.png">
+There are 5 LFOs. The LFOs can be synced to the bpm using the 'sync' button, and the 'r' button enables retrigger mode, where the LFO will be restarted the moment you press a note.
+    </td>
+    <td>
+<img src="https://kaixo.me/assets/CMBNEX/CMBNEX%20Macros.png">
+There are 5 macros available. The macros themselves can also be modulated by other modulation sources.
+    </td>
+  </tr>
+</table>
 
 ## Polyphony
 There is an option to turn off polyphonic mode. When in monophonic mode by default the gain envelope will retrigger, meaning it will jump back to the start of the envelope when a new note is pressed. You can turn this off by toggling the Retrigger button off. When in polyphonic mode, each voice will be generated on a separate CPU core, you can turn this off by toggling the Threads button off in case this causes any issues.
