@@ -152,21 +152,23 @@ There are 5 macros available. The macros themselves can also be modulated by oth
   </tr>
 </table>
 
-## Settings
+## General
 <table>
   <tr>
     <th>Settings</th>
+    <th>Preset</th>
   </tr>
   <tr>
     <td>
 <img align="left" src="https://kaixo.me/assets/CMBNEX/CMBNEX%20Settings.png">
 When you click on the CMBNEX logo you get this little popup. You can change the ui's highlight color using the sliders, and you can turn on light mode if you fancy that. There is also 2 additional per-instance settings, 'High Speed Modulation' will make the internal modulation run at audio rate, when disabled the internal modulation runs 4x slower during playback. When exporting a sound, audio rate modulation is always used! 'Oversample On Export' means when you're exporting from your DAW, CMBNEX will always oversample 8x instead of the specified playback oversample amount.
     </td>
+    <td>
+<img align="left" src="https://kaixo.me/assets/CMBNEX/CMBNEX%20Preset.png">
+When you press the preset name in the top bar you can select a preset file (.cmbnex). You can save a preset by clicking the Save button. The Init button will reset the entire plugin back to the default preset, be careful, this is irreversable!
+    </td>
   </tr>
 </table>
 
 ## Polyphony
 There is an option to turn off polyphonic mode. When in monophonic mode by default the gain envelope will retrigger, meaning it will jump back to the start of the envelope when a new note is pressed. You can turn this off by toggling the Retrigger button off. When in polyphonic mode, each voice will be generated on a separate CPU core, you can turn this off by toggling the Threads button off in case this causes any issues.
-
-## Presets
-When you press the preset name in the top bar you can select a preset file (.cmbnex). You can save a preset by clicking the Save button. The Init button will reset the entire plugin back to the default preset, be careful, this is irreversable!
