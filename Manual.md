@@ -1,5 +1,7 @@
 CMBNEX Is a 4 [oscillator](#Oscillators) VST3 synth with a unique tuneable 2 dimensional [waveshaper](#Waveshaper) and 3 [combiners](#Combiners) that use several algorithms to combine incoming signals. All parameters have 4 slots for internal modulation from several modulation sources like [envelopes](#Envelopes), [LFOs](#LFOs), and [macros](#Macros).
 
+![image](https://kaixo.me/assets/CMBNEX/CMBNEX%20Default2.png)
+
 ## Oscillators
 <table>
   <tr>
