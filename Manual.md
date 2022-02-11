@@ -7,40 +7,40 @@ CMBNEX Is a 4 [oscillator](#Oscillators) VST3 synth with a unique tuneable 2 dim
   </tr>
   <tr>
     <td>
-<img align="right" width="70%" src="https://kaixo.me/assets/CMBNEX/CMBNEX%20Oscillators.png">
-CMBNEX is equipped with 4 oscillators, each with their own waveshaper, wavefolder, noise generator, drive, and filter. Each of these little modules can be toggled on and off, and they will be applied on the signal from left to right. An oscillator can be toggled off entirely by toggling the big green button. 
+<img align="right" width="70%" src="https://kaixo.me/assets/CMBNEX/CMBNEX%20Oscillators2.png">
+CMBNEX is equipped with 4 oscillators with the option to do up to 8 voices of unison, each with their own waveshaper, wavefolder, drive, and filter. Each of these little modules can be toggled on and off, and they will be applied on the signal from left to right. An oscillator can be toggled off entirely by toggling the big green button. 
     </td>
   </tr>
 </table>
 <table>
   <tr>
+    <th><h3>Unison</h3></th>
     <th><h3>Wavetable</h3></th>
-    <th><h3>Waveshaper</h3></th>
   </tr>
   <tr>
     <td>
-<img align="left" src="https://kaixo.me/assets/CMBNEX/CMBNEX%20Wavetable.png">
-The oscillator is equipped with a basic anti-aliased sine-triangle-saw-square wavetable. There are several direct parameters that can change the output of the wavetable directly. The 'Phase' offsets the phase of the wavetable, however, it is applied after the 'PW' (Pulse Width) parameter. The 'PW' parameter squeezes the waveform either left (-100%) or right (100%). The 'Bend' parameter bends the waveform left (-100%) or right (100%). The 'WTP' (WaveTable Position) changes the position in the sine-triangle-saw-square wavetable. 'Sync' is the classic hard sync effect up to 800%. 'Offset' adds a vertical offset to the wave, which can be used to manually remove DC offset.
+<img align="left" src="https://kaixo.me/assets/CMBNEX/CMBNEX%20Unison.png">
+Each oscillator can have up to 8 voices of unison. The 'detune' parameter determines how far the voices' pitch will be spread apart. The 'width' parameter will change how wide the voices will be spread left and right. The 3 unison modes are: 'c' is classic, each voice will just be detuned a fixed amount each time you press a note. Unless the random phase button is toggled in the [wavetable](#Wavetable) section, in which case the detune of each voice will be random each time. 'n' is noise mode, each voice will behave exactly like in classic mode, except the detune amount will be modulated with noise, which gives it a noisy sound. 'p' is phase mode, where the phase of each voice will be the same when you press a note, giving it a phaser-like sound. When the random phase is toggled the phases remain aligned with each other, but the phase will be randomized when you press a note.
     </td>
+    <td>
+<img align="left" src="https://kaixo.me/assets/CMBNEX/CMBNEX%20Wavetable.png">
+The oscillator is equipped with a basic anti-aliased sine-triangle-saw-square wavetable. There are several direct parameters that can change the output of the wavetable directly. The 'Phase' offsets the phase of the wavetable, however, it is applied after the 'PW' (Pulse Width) parameter. The little 'r' button randomizes the phase each time you press a note. The 'PW' parameter squeezes the waveform either left (-100%) or right (100%). The 'Bend' parameter bends the waveform left (-100%) or right (100%). The 'WTP' (WaveTable Position) changes the position in the sine-triangle-saw-square wavetable. 'Sync' is the classic hard sync effect up to 800%. 'Offset' adds a vertical offset to the wave, which can be used to manually remove DC offset.
+    </td>
+  </tr>
+</table>
+<table>
+  <tr>
+    <th><h3>Waveshaper</h3></th>
+    <th><h3>Wavefolder</h3></th>
+  </tr>
+  <tr>
     <td>
 <img align="left" src="https://kaixo.me/assets/CMBNEX/CMBNEX%20Waveshaper.png">
 The 2-dimensional waveshaper applies a certain shaper to the phase (x-axis) and the waveform itself (y-axis). Both axes have the same 8 shapers, the 'SHP-X' and 'SHP-Y' parameters interpolate between these different shapers. Every shaper contains a mix of 3 sine-like shapers with a unique frequency parameter, the 'morph' parameter increases this frequency so the shaper will generate higher frequency harmonics. This parameter basically lets you *tune* the waveshaper. The 'freeze' button enables the frequency freeze function, which adjusts the value of the 'morph' internally so the produced harmonic content stays at the same frequency no matter what note is pressed. Practically *freezing* the harmonic content.
     </td>
-  </tr>
-</table>
-<table>
-  <tr>
-    <th><h3>Wavefolder</h3></th>
-    <th><h3>Noise</h3></th>
-  </tr>
-  <tr>
     <td>
 <img align="left" src="https://kaixo.me/assets/CMBNEX/CMBNEX%20Fold.png">
 The wavefolder is a simple algorithm that makes the wave fold in on itself when it starts clipping. The wavefolder has a 'gain' parameter to force this wave folding, and it has a 'bias' parameter which vertically offsets the wave.
-    </td>
-    <td>
-<img align="left" src="https://kaixo.me/assets/CMBNEX/CMBNEX%20Noise.png">
-A simple noise generator. Generates white noise that can be shaped with the 'color' parameter, which applies a lowpass (-100%) or highpass (100%) filter.
     </td>
   </tr>
 </table>
@@ -56,11 +56,11 @@ A simple noise generator. Generates white noise that can be shaped with the 'col
 Simple drive algorithm, uses a tanh curve to saturate the waveform. The 'Shape' parameter interpolates the signal between simply clipping the wave (0%) and using the tanh curve (100%).
     </td>
     <td>
-<img align="left" src="https://kaixo.me/assets/CMBNEX/CMBNEX%20Filter.png">
+<img align="left" src="https://kaixo.me/assets/CMBNEX/CMBNEX%20Filter2.png">
 Normal filter, selection between Lowpass, Highpass, and Bandpass filter. Frequency range is 30-22000. It uses a simple second order IIR filter (Biquad).
     </td>
     <td>
-<img align="left" src="https://kaixo.me/assets/CMBNEX/CMBNEX%20Routing.png">
+<img align="left" src="https://kaixo.me/assets/CMBNEX/CMBNEX%20Routing2.png">
 The output of an oscillator can be sent to a Combiner input ('I', 'II', 'III', 'IV', 'V', or 'VI') or directly to the output ('O').
     </td>
   </tr>
@@ -73,7 +73,7 @@ The output of an oscillator can be sent to a Combiner input ('I', 'II', 'III', '
   </tr>
   <tr>
     <td>
-<img align="left" src="https://kaixo.me/assets/CMBNEX/CMBNEX%20Combiners.png">
+<img align="left" src="https://kaixo.me/assets/CMBNEX/CMBNEX%20Combiners2.png">
 A Combiner has 2 inputs, marked with roman numerals. Those inputs will be combined using several algorithms. Each algorithm has a separate mix slider, so you have fine control over the mix of each of them. The results of each algorithm is then summed up and fed into the wavefolder, drive, and filter. Since some of the combiner algorithms can create incredibly strange waveforms, the result is always clipped. There is an additional option to remove DC offset.
     </td>
   </tr>
@@ -142,12 +142,25 @@ On top of all this there are 5 envelopes, 5 LFOs, and 5 macros. Each parameter h
 CMBNEX has 5 normal ADSR envelopes. The first envelope is always mapped to the gain.
     </td>
     <td>
-<img src="https://kaixo.me/assets/CMBNEX/CMBNEX%20LFOs.png">
+<img src="https://kaixo.me/assets/CMBNEX/CMBNEX%20LFOs2.png">
 There are 5 LFOs. The LFOs can be synced to the bpm using the 'sync' button, and the 'r' button enables retrigger mode, where the LFO will be restarted the moment you press a note.
     </td>
     <td>
 <img src="https://kaixo.me/assets/CMBNEX/CMBNEX%20Macros.png">
 There are 5 macros available. The macros themselves can also be modulated by other modulation sources.
+    </td>
+  </tr>
+</table>
+
+## Settings
+<table>
+  <tr>
+    <th>Settings</th>
+  </tr>
+  <tr>
+    <td>
+<img align="left" src="https://kaixo.me/assets/CMBNEX/CMBNEX%20Settings.png">
+When you click on the CMBNEX logo you get this little popup. You can change the ui's highlight color using the sliders, and you can turn on light mode if you fancy that. There is also 2 additional per-instance settings, 'High Speed Modulation' will make the internal modulation run at audio rate, when disabled the internal modulation runs 4x slower during playback. When exporting a sound, audio rate modulation is always used! 'Oversample On Export' means when you're exporting from your DAW, CMBNEX will always oversample 8x instead of the specified playback oversample amount.
     </td>
   </tr>
 </table>
