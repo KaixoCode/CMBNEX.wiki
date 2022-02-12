@@ -127,7 +127,7 @@ A Combiner has 2 inputs, marked with roman numerals. Those inputs will be combin
   </tr>
   <tr>
     <td>
-On top of all this there are 5 envelopes, 5 LFOs, and 5 macros. Each parameter has 4 slots to be modulated by any of those. Besides those modulation sources, there's also Key, Velocity, Random, and Mod (mod wheel) sources. The random source will generate a random value every time a note is pressed.
+There are 5 envelopes, 5 LFOs, and 5 macros. Each parameter has 4 slots to be modulated by any of those. Besides those modulation sources, there's also Key, Velocity, Random, and Mod (mod wheel) sources. The random source will generate a random value every time a note is pressed. You assign a modulation source to a parameter by dragging it to one of the boxes below a parameter, once it's assigned you can change how much it modulates by dragging it up or down. To remove a modulation you simply CTRL-click on the box. Double-clicking on a modulation box resets the modulation amount.
     </td>
   </tr>
 </table>
