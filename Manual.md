@@ -167,7 +167,7 @@ When you click on the CMBNEX logo you get this little popup. You can change the 
     </td>
     <td>
 <img src="https://kaixo.me/assets/CMBNEX/CMBNEX%20Preset.png">
-When you press the preset name in the top bar you can select a preset file (.cmbnex). You can save a preset by clicking the Save button. The Init button will reset the entire plugin back to the default preset, be careful, this is irreversable!
+When you press the preset name in the top bar you can select a preset file (.cmbnex). You can save a preset by clicking the Save button. The Init button will reset the entire plugin back to the default preset, to prevent you from accidentally clicking this destructive button after you press it once it will display "Sure?", and then you have to wait half a second and press again to actually reset it to the default preset.
     </td>
   </tr>
 </table>
